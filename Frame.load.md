@@ -3,7 +3,7 @@
 ```json
 {
 "border-bottom" : "10px",
-transform : "scale(1,1) translate(10px)",
+"transform" : "scale(1,1) translate(10px)",
 }
 ```
 
@@ -13,8 +13,7 @@ transform : "scale(1,1) translate(10px)",
 
 ### properties
 * property : {"border-bottom" : "10px"}
-* transform : {"scale" : PropertyObject => array = [1,1], separator = ","
-               "translate" : "10px"}
+* transform : {"scale" : PropertyObject(array = [1,1],separator = ","), "translate" : "10px"}
 
 
 
