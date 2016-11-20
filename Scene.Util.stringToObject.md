@@ -5,9 +5,6 @@
 * Object(PropertyObject)
 
 |strings|return|
-|---|---|
 |"10px"|"10px"|
-|---|---|
 |10|10|
-|---|---|
 |"10px"|"10px"|
