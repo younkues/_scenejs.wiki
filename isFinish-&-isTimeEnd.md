@@ -2,6 +2,9 @@
 
 isFinish & isTimeEnd Function confirms whether this **Scene** or **SceneItem** is finished.
 
+return **true / false**
+
+
 
 
 
